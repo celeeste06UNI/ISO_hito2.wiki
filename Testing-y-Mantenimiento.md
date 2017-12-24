@@ -14,6 +14,10 @@ IMPORTANTE:
 ## Testing
 En la memoria se incluye un apartado de Testing en el que podemos encontrar el diseño de los test y para ello a parte de la descripcion en la memoria se ha creado un fichero excel que se puede encontrar [aquí](https://drive.google.com/file/d/1kawkb_ZS8ynmaAJpLMigtTERshBDM8IU/view?usp=sharing)
 
+Además de esto, los resultados de Jacoco y Surfire iniciales se pueden consultar [aquí](https://drive.google.com/file/d/1F60y4XQZ8ueAzv0fx5SUdk2j70_asMAM/view?usp=sharing)
+
+Los resultados de Jacoco y Surfire finales despues de realizar el testing y el mantenimiento se pueden encontrar [aquí](https://drive.google.com/file/d/1lsvlFY-b2KPQa0LuF59FKiRPfICb2vhk/view?usp=sharing)
 
 ***
 ## Mantenimiento
+Al igual que en testing, el mantenimiento también puede encontrarse en la memoria del inicio de la página y los resultados iniciales se pueden encontrar [aquí](https://drive.google.com/file/d/1JIUkRVnOH8pmnxAYpb40sjXhqmY41xMj/view?usp=sharing). Además, los resultados finales, se pueden encontrar [aquí](https://drive.google.com/file/d/1lsvlFY-b2KPQa0LuF59FKiRPfICb2vhk/view?usp=sharing)
